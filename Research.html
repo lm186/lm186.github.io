@@ -41,7 +41,7 @@
   <p>A current focus of my work is the statistical assessment of generative models, particularly methods that accommodate a range of study and sampling designs. I am also interested in models and algorithms for nonparametric inference, as well as methods for analyzing complex biomedical data, especially microbiome sequencing and flow cytometry data.</p>
 
   <h2>Support</h2>
-  <p>My research group is currently supported by both the NSF (DMS-2152999) and the NIH (NIGMS grant R01-GM135440). Prior support: NSF (DMS-1309057, DMS-1612889, DMS-1749789, DMS-2013930, and EEC-2133504) and a <a href="http://research.google.com/research-outreach.html#/research-outreach/faculty-engagement/faculty-research-awards">Google Faculty Research Award</a>.</p>
+  <p>My research group has received support from the NSF (DMS-1309057, DMS-1612889, DMS-1749789, DMS-2013930, DMS-2152999, DMS-2531539, and EEC-2133504), the NIH (NIGMS grant R01-GM135440), and a <a href="http://research.google.com/research-outreach.html#/research-outreach/faculty-engagement/faculty-research-awards">Google Faculty Research Award</a>.</p>
 
   <h2 id="publications-heading">Publications</h2>
   <div class="publication-tools" aria-labelledby="publications-heading">
@@ -55,6 +55,8 @@
 
   <div class="publication-view is-active" id="publications-by-year" role="tabpanel" aria-labelledby="publication-tab-year" data-publication-panel="year">
   <ul class="pub-list pub-list-with-year-tags">
+    <li data-topic="microbiome-biomedical" data-year="2026"><span class="pub-year-tag">2026</span> Dai Q, Granek JA, Gunsch C, Shi P, and Ma L. Read-level sequence representations retain sample information in sparse metagenomes. <a href="https://doi.org/10.64898/2026.11.30.770276">[bioRxiv]</a></li>
+
     <li data-topic="nonparametric-models" data-year="2026"><span class="pub-year-tag">2026</span> Ma P and Ma L. A residual tree Gaussian process modeling framework for high-dimensional data. <a href="http://arxiv.org/abs/2610.02893">[arxiv]</a> <a href="https://github.com/pulongma/ResTree">[R package]</a> <a href="https://github.com/pulongma/ResidualTree-paper">[code for experiments]</a></li>
 
     <li data-topic="testing-design" data-year="2026"><span class="pub-year-tag">2026</span> Ma L. Predictive likelihood ratios for language model watermark detection. <span class="venue">Technical report (AI-assisted).</span> <a href="http://arxiv.org/abs/2609.15657">[arxiv]</a> <a href="https://github.com/MaStatLab/PLRWatermark">[GitHub repo]</a></li>
@@ -74,8 +76,6 @@
     <li data-topic="testing-design" data-year="2026"><span class="pub-year-tag">2026</span> Awaya N, Xu Y, and Ma L. Two-sample comparison through additive tree models for density ratios. <a href="https://youtu.be/-8pFpWZCo-k?si=wZ3rf0CMhUbKNi4m">[<b>plenary talk@bnp14</b>]</a> <a href="https://arxiv.org/abs/2508.03059">[arxiv]</a></li>
 
     <li data-topic="nonparametric-models" data-year="2026"><span class="pub-year-tag">2026</span> Luo H, Horiguchi A, and Ma L. Wavelet tree ensembles for triangulable manifolds. <a href="http://arxiv.org/abs/2601.20254">[arxiv]</a></li>
-
-    <li data-topic="microbiome-biomedical" data-year="2026"><span class="pub-year-tag">2026</span> Dai Q, Granek JA, Gunsch C, Shi P, and Ma L. Read-level sequence representations retain sample information in sparse metagenomes. <a href="https://doi.org/10.64898/2026.11.30.770276">[bioRxiv]</a></li>
 
     <li data-topic="microbiome-biomedical" data-year="2026"><span class="pub-year-tag">2026</span> Siddiqui NY, Diaz NM, Burnett L, Zemlin J, Ma L, and Karstens LY. The Urogenital Lactobacillus Axis Across Menopause: Connections Between the Vagina, Bladder, and Urinary Metabolome. <a href="https://www.biorxiv.org/content/10.64898/2026.09.18.751586">[bioRxiv]</a></li>
 
@@ -185,9 +185,9 @@
 <script>
   (function () {
     var topicDefinitions = [
+      ["microbiome-biomedical", "Microbiome, genomics, and other biomedical applications"],
       ["testing-design", "Model evaluation, study design, and hypothesis testing"],
-      ["nonparametric-models", "Trees, mixtures, and other generative models"],
-      ["microbiome-biomedical", "Microbiome, genomics, and other biomedical applications"]
+      ["nonparametric-models", "Trees, mixtures, and other generative models"]
     ];
 
     var byYear = document.getElementById("publications-by-year");
